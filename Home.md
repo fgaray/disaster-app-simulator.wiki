@@ -1,0 +1,6 @@
+Libcppsim básicamente utiliza dos componentes para definir los elementos de la simulación:
+
+* process (process.hh)
+* resources (resource.hh)
+
+Los process son aquellos elementos que se ejecutan, que tienen algún cambio en el estado de la simulación consumiendo tiempo, mientras que los resources pueden utilizar process para ejecutarse.
